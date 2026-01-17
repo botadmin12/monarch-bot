@@ -1,0 +1,99 @@
+/* webapp/src/components/Verify.css */
+:root {
+  --bmx-green: #00ff41;
+  --bmx-dark: #0d1117;
+  --bmx-dim: #003b00;
+}
+
+body {
+  background-color: var(--bmx-dark);
+  color: var(--bmx-green);
+  font-family: 'Courier New', Courier, monospace;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.terminal-container {
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  padding: 20px;
+  border: 1px solid var(--bmx-green);
+  box-shadow: 0 0 15px var(--bmx-dim);
+  background: rgba(0, 0, 0, 0.9);
+}
+
+h2 {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-bottom: 1px dashed var(--bmx-green);
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+  font-size: 1.2rem;
+}
+
+.slider-container {
+  position: relative;
+  width: 100%;
+  height: 60px;
+  background: #000;
+  border: 2px solid var(--bmx-green);
+  border-radius: 30px;
+  overflow: hidden;
+  user-select: none;
+  touch-action: none; /* Crucial for mobile dragging */
+}
+
+.slider-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.9rem;
+  opacity: 0.8;
+  pointer-events: none;
+  width: 100%;
+}
+
+.slider-handle {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 52px;
+  height: 52px;
+  background: var(--bmx-green);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: grab;
+  color: #000;
+  font-weight: bold;
+  font-size: 1.5rem;
+  box-shadow: 0 0 10px var(--bmx-green);
+}
+
+.slider-handle:active {
+  cursor: grabbing;
+}
+
+.status-log {
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #555;
+  text-align: left;
+}
+
+.success-anim {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 10px var(--bmx-green); }
+  50% { box-shadow: 0 0 25px var(--bmx-green); }
+  100% { box-shadow: 0 0 10px var(--bmx-green); }
+}

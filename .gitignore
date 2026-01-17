@@ -1,0 +1,9 @@
+.env
+terminal.db
+__pycache__/
+*.pyc
+venv/
+venv77/
+webapp/node_modules/
+webapp/build/
+.DS_Store
