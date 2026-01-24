@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/monarch-bot/static/js/main.33f28b57.js",
+    "main.js": "/monarch-bot/static/js/main.b5e9fcfb.js",
     "index.html": "/monarch-bot/index.html",
-    "main.33f28b57.js.map": "/monarch-bot/static/js/main.33f28b57.js.map"
+    "main.b5e9fcfb.js.map": "/monarch-bot/static/js/main.b5e9fcfb.js.map"
   },
   "entrypoints": [
-    "static/js/main.33f28b57.js"
+    "static/js/main.b5e9fcfb.js"
   ]
 }
