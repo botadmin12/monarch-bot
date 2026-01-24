@@ -1,13 +1,10 @@
 {
   "files": {
-    "main.css": "/monarch-bot/static/css/main.6a605f3d.css",
-    "main.js": "/monarch-bot/static/js/main.694e1e9c.js",
+    "main.js": "/monarch-bot/static/js/main.57eb0234.js",
     "index.html": "/monarch-bot/index.html",
-    "main.6a605f3d.css.map": "/monarch-bot/static/css/main.6a605f3d.css.map",
-    "main.694e1e9c.js.map": "/monarch-bot/static/js/main.694e1e9c.js.map"
+    "main.57eb0234.js.map": "/monarch-bot/static/js/main.57eb0234.js.map"
   },
   "entrypoints": [
-    "static/css/main.6a605f3d.css",
-    "static/js/main.694e1e9c.js"
+    "static/js/main.57eb0234.js"
   ]
 }
